@@ -1,95 +1,112 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10172A,50:263B70,100:00B8D9&text=ALI%20GULL%20BULLO&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%7C%20DEVELOPMENT%20%7C%20DESIGN&descSize=13&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:10172A,50:263B70,100:00B8D9\&text=ALI%20GULL%20BULLO\&fontSize=46\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=SOFTWARE%20ENGINEERING%20%7C%20DEVELOPMENT%20%7C%20DESIGN\&descSize=13\&descAlignY=60)" width="100%" alt="Ali Gull Bullo"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:080C1C,45:172554,100:0891B2&text=ALI%20GULL%20BULLO&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEERING%20%7C%20CREATIVE%20DEVELOPMENT&descSize=13&descAlignY=60" width="100%" alt="ALI GULL BULLO - Profile Header"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=48D9E8&center=true&vCenter=true&width=750&lines=Software+Engineering+Student;Web+%26+Mobile+App+Development;Python+%26+C%2B%2B+Programming;UI%2FUX+%26+Graphic+Design;AI-Assisted+Development;Cybersecurity+Enthusiast](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=48D9E8\&center=true\&vCenter=true\&width=750\&lines=Software+Engineering+Student;Web+%26+Mobile+App+Development;Python+%26+C%2B%2B+Programming;UI%2FUX+%26+Graphic+Design;AI-Assisted+Development;Cybersecurity+Enthusiast)" alt="Introduction"/>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Software+Engineering+Student;Web+%26+Mobile+Application+Development;Python+%7C+C%2B%2B+%7C+JavaScript;UI%2FUX+%26+Creative+Design;AI-Assisted+Development;Cybersecurity+Enthusiast" alt="Professional Animated Introduction"/>
+
+<br/>
 
 **Learning, Building and Innovating Through Technology.**
 
-\<img src="[https://komarev.com/ghpvc/?username=aligullbullo&label=PROFILE+VIEWS&color=263B70&style=flat-square](https://komarev.com/ghpvc/?username=aligullbullo\&label=PROFILE+VIEWS\&color=263B70\&style=flat-square)" alt="Profile Views"/>
+<br/>
 
-\</div>
+<img src="https://komarev.com/ghpvc/?username=aligullbullo&label=PROFILE+VIEWS&color=0891B2&style=flat-square" alt="Profile Views"/>
+
+</div>
 
 ---
 
-## About Me
+<h2 align="center">ABOUT ME</h2>
 
-I'm Ali Gull Bullo, a Software Engineering student with an interest in software development, artificial intelligence, interface design and digital technology.
+I'm **Ali Gull Bullo**, a Software Engineering student interested in building useful digital products through programming, design and emerging technologies.
 
-Currently pursuing my BS Software Engineering at the **University of Sindh, Jamshoro**.
+Currently pursuing **BS Software Engineering** at the University of Sindh, Jamshoro, Pakistan.
 
-I enjoy learning new technologies and turning ideas into practical digital solutions. Alongside programming, I have a strong interest in UI/UX and visual design, and I explore AI tools to make development and everyday workflows more productive.
+My interests include software development, web and mobile applications, UI/UX design, artificial intelligence and cybersecurity. I also enjoy exploring creative ways to combine design and technology to build practical solutions.
 
 - Software Engineering Student
-- Web and Mobile Application Development
+- Web & Mobile Application Development
 - Python and C++ Programming
+- JavaScript and Frontend Development
 - UI/UX and Graphic Design
-- AI-Assisted Development and AI Applications
-- Cybersecurity and Linux Fundamentals
+- AI-Assisted Development
+- Cybersecurity Fundamentals
 - Computer Education and Teaching
 - Founder of Digital Sathi Network
 
 ---
 
-## Technical Skills & Interests
+<h2 align="center">TECHNICAL SKILLS</h2>
 
-### Programming Languages
+<h3 align="center">Programming Languages</h3>
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=python,cpp,html,css,js&theme=dark](https://skillicons.dev/icons?i=python,cpp,html,css,js\&theme=dark)" alt="Programming Languages"/>
-\</div>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,js&theme=dark" alt="Python, C++ and JavaScript"/>
+</div>
 
-### Web Development
+<h3 align="center">Web Development</h3>
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,js,flask&theme=dark](https://skillicons.dev/icons?i=html,css,js,flask\&theme=dark)" alt="Web Development"/>
-\</div>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,flask&theme=dark" alt="HTML, CSS, JavaScript and Flask"/>
+</div>
 
-Responsive Web Development · Frontend Development · Backend Concepts · Python Flask
+<p align="center">
+Responsive Websites · Frontend Development · Backend Concepts · Python Flask
+</p>
 
-### Mobile Application Development
+<h3 align="center">Mobile Application Development</h3>
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=androidstudio&theme=dark](https://skillicons.dev/icons?i=androidstudio\&theme=dark)" alt="Android Studio"/>
-\</div>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" alt="Android Studio"/>
+</div>
 
-Mobile App Development · Android Development Exploration · Mobile UI Design
+<p align="center">
+Mobile Application Development · Android Development Exploration · Mobile Interface Design
+</p>
 
-### UI/UX & Graphic Design
+<h3 align="center">UI/UX & Graphic Design</h3>
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=figma&theme=dark](https://skillicons.dev/icons?i=figma\&theme=dark)" alt="Figma"/>
-\</div>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma"/>
+</div>
 
-User Interface Design · User Experience Concepts · Wireframing · Visual Design · Graphic Design · Creative Layouts
+<p align="center">
+User Interface Design · User Experience · Wireframing · Visual Design · Graphic Design · Creative Layouts
+</p>
 
-### Artificial Intelligence
+<h3 align="center">Artificial Intelligence</h3>
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=python,vscode,github&theme=dark](https://skillicons.dev/icons?i=python,vscode,github\&theme=dark)" alt="Development Tools"/>
-\</div>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,vscode&theme=dark" alt="Python and VS Code"/>
+</div>
 
-AI-Assisted Coding · Working with AI Tools · Basic AI-Powered Applications · AI Integration Concepts · Development Automation
+<p align="center">
+AI-Assisted Coding · AI Tools · Basic AI-Powered Applications · AI Integration Concepts · Development Workflows
+</p>
 
-### Cybersecurity & Systems
+<h3 align="center">Cybersecurity & Systems</h3>
 
-\<div align="center">
-\<img src="[https://skillicons.dev/icons?i=linux,kali,bash,git&theme=dark](https://skillicons.dev/icons?i=linux,kali,bash,git\&theme=dark)" alt="Cybersecurity Tools"/>
-\</div>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,git&theme=dark" alt="Linux, Kali Linux, Bash and Git"/>
+</div>
 
-Cybersecurity Fundamentals · Linux · Network Security Concepts · Information Security · Ethical Hacking Fundamentals
+<p align="center">
+Linux · Cybersecurity Fundamentals · Network Security Concepts · Information Security
+</p>
 
 ---
 
-## Projects & Initiatives
+<h2 align="center">SELECTED PROJECTS</h2>
 
 ### Digital Sathi Network
 
-**Founder | Educational Technology Initiative**
+**Founder | Educational Technology**
 
-An initiative focused on digital education, student learning, online resources and educational technology. Working towards building useful digital learning and assessment experiences.
+An educational technology initiative focused on digital education, student preparation, online learning and educational resources. Working towards practical digital learning and assessment solutions.
 
-Website: [https://www.digitalsathinetwork.site](https://www.digitalsathinetwork.site)
+[Visit Digital Sathi Network](https://www.digitalsathinetwork.site)
 
 ### ALVIS AI
 
@@ -105,80 +122,76 @@ A project concept focused on laptop hardware information, device specifications 
 
 ### University Mock Test Systems
 
-**Educational Software Projects**
+**Educational Software Development**
 
-Exploring digital MCQ practice, mock examinations, student assessment and university entry-test preparation.
-
----
-
-## GitHub Statistics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=aligullbullo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=aligullbullo\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aligullbullo&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=aligullbullo\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=aligullbullo&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=aligullbullo\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-\</div>
+Digital assessment concepts involving MCQ practice, mock examinations and university entry-test preparation.
 
 ---
 
-## Current Learning & Goals
+<h2 align="center">GITHUB STATISTICS</h2>
 
-| Field                   | Focus                                        |
-| ----------------------- | -------------------------------------------- |
-| Software Engineering    | Programming and software development         |
-| Programming             | Python, C++ and JavaScript                   |
-| Web Development         | Modern and responsive websites               |
-| Mobile Development      | Android and mobile applications              |
-| UI/UX Design            | User-friendly digital experiences            |
-| Artificial Intelligence | AI tools and practical applications          |
-| Cybersecurity           | Security fundamentals and Linux              |
-| Entrepreneurship        | Educational technology and digital solutions |
+<div align="center">
 
----
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=aligullbullo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-## Connect With Me
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aligullbullo&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
-\<div align="center">
+<br/><br/>
 
-\<a href="[https://www.linkedin.com/in/ali-gull-bullo-111106458/](https://www.linkedin.com/in/ali-gull-bullo-111106458/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
+<img width="75%" src="https://streak-stats.demolab.com?user=aligullbullo&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
-\<a href="[https://www.digitalsathinetwork.site](https://www.digitalsathinetwork.site)"> \<img src="[https://img.shields.io/badge/Website-Digital_Sathi_Network-263B70?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-Digital_Sathi_Network-263B70?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Website"/> \</a>
-
-\<a href="[https://wa.me/923092688664](https://wa.me/923092688664)"> \<img src="[https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/> \</a>
-
-\<a href="[https://www.facebook.com/profile.php?id=61590311895773](https://www.facebook.com/profile.php?id=61590311895773)"> \<img src="[https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" alt="Facebook"/> \</a>
-
-\<a href="[https://whatsapp.com/channel/0029VbBJnBM5a245co8DUh2u](https://whatsapp.com/channel/0029VbBJnBM5a245co8DUh2u)">
-\<img src="[https://img.shields.io/badge/WhatsApp_Channel-Join-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp_Channel-Join-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp Channel"/>
-\</a>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<h2 align="center">CURRENT INTERESTS & GOALS</h2>
 
-### "Learning by Building. Growing by Creating."
+<div align="center">
 
-I believe good technology should solve problems, make life easier and create meaningful experiences.
+| Area | Focus |
+|:--|:--|
+| Programming | Python, C++ and JavaScript |
+| Web Development | Modern web applications |
+| Mobile Development | Android and mobile apps |
+| UI/UX Design | User-friendly interfaces |
+| Artificial Intelligence | AI tools and practical applications |
+| Cybersecurity | Linux and security fundamentals |
+| Software Engineering | Practical software solutions |
+| Entrepreneurship | Educational technology |
 
-**Think · Design · Develop · Improve**
+</div>
 
-\<br/>
+---
+
+<h2 align="center">LET'S CONNECT</h2>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ali-gull-bullo-111106458/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<a href="https://www.digitalsathinetwork.site"><img src="https://img.shields.io/badge/Portfolio-Digital_Sathi_Network-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+
+<a href="https://wa.me/923092688664"><img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+
+<a href="https://www.facebook.com/profile.php?id=61590311895773"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+
+<a href="https://whatsapp.com/channel/0029VbBJnBM5a245co8DUh2u"><img src="https://img.shields.io/badge/WhatsApp_Channel-Join-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Channel"/></a>
+
+</div>
+
+---
+
+<div align="center">
+
+### Learning by Building. Growing by Creating.
+
+I enjoy exploring ideas, learning new technologies and developing digital solutions that bring creativity and functionality together.
 
 **ALI GULL BULLO**
 
-*Software Engineering | Development | Design | Innovation*
+Software Engineering · Development · Design · Innovation
 
-\</div>
+</div>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00B8D9,50:263B70,100:10172A&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00B8D9,50:263B70,100:10172A\&height=110\&section=footer)" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0891B2,50:172554,100:080C1C" width="100%" alt="Profile Footer"/>
 
